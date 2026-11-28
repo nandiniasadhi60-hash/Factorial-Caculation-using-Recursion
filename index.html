@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Factorial Calculator</title>
+
+    <!-- Connect CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator">
+        <h1>Factorial Calculator</h1>
+
+        <p>Calculate the factorial of a number using recursion.</p>
+
+        <input
+            type="number"
+            id="numberInput"
+            placeholder="Enter a number (0-20)"
+            min="0"
+            max="20"
+        >
+
+        <button onclick="calculateFactorial()">Calculate</button>
+        <button onclick="resetCalculator()">Reset</button>
+
+        <h2 id="result">Result: </h2>
+    </div>
+
+    <!-- Connect JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+</html>
